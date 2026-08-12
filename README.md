@@ -6,24 +6,6 @@ Nexa is an AI-powered website auditing tool that analyzes a website's performanc
 
 🌐 Live Demo: https://globalsufyanenterprise.github.io/nexa-ai-website-auditor/
 
----
-
-## 📸 Screenshots
-
-### Homepage
-
-Nexa provides a simple interface where users can enter a website URL and start an audit.
-
-![Nexa AI Homepage](assets/nexa-home.png)
-
-### Website Checks & AI Insights
-
-Nexa presents website health information across multiple categories and provides AI-powered recommendations for improvement.
-
-![Nexa AI Features and Insights](assets/nexa-insights.png)
-
----
-
 ## 🚀 Features
 
 - 🌐 Website URL auditing
